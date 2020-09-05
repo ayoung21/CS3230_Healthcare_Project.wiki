@@ -7,7 +7,6 @@
 * As an admin, I want to be able to delete doctors and nurses so their information can be removed from the system.
 * As an admin, I want to be able to view all users so that I can easily view current information.
 * As a nurse, I want to be able to login so that I can view and edit patient information.
-* As a doctor, I want to be able to login so that I can view patient information.
 
 ## Second priority
 * As a nurse, I want to be able to see my name so that I know if I'm logged in.
