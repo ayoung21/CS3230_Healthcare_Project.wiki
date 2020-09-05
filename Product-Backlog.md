@@ -2,7 +2,8 @@
 
 ## As an Admin / Initial User
 * I want to be able to create an admin account so that I can manage other users.
-* I want to be able to create doctors and nurses accounts so they can use the application.
+* I want to be able to create doctor accounts so they can use the application.
+* I want to be able to create nurse accounts so they can use the application.
 * I want to be able to edit information for doctors and nurses so their information can be updated.
 * I want to be able to delete doctors and nurses so their information can be removed from the system.
 * I want to be able to view all users so that I can easily view current information.
