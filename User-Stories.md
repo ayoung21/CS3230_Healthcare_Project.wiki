@@ -7,9 +7,6 @@
 * I want to be able to view all users so that I can easily view current information.
 * I want to be able to login so that I can view, edit, and delete accounts.
 
-## As a Doctor
-* I want to be able to login so that I can view patient information.
-
 ## As a Nurse
 * I want to be able to login so that I can view and edit patient information.
 * I want to be able to see my name so that I know if I'm logged in.
