@@ -1,4 +1,4 @@
-# Product Backlog and Notes
+# Product Backlogs
 
 ## First priority
 * As an initial user, I want to be able to create an admin account so that I can manage other users.
