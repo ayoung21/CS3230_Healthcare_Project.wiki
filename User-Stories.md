@@ -1,4 +1,4 @@
-# The page contains the user stores sorted by user. The Product Backlog page contains the prioritized user stories.
+# The page contains the user stores sorted by user. The [Product Backlog page](https://github.com/ayoung21/CS3230_Healthcare_Project/wiki/Product-Backlog) contains the prioritized user stories.
 
 ## As an Admin / Initial User
 * I want to be able to create an admin account so that I can manage other users.
