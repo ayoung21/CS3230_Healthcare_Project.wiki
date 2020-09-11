@@ -1,3 +1,5 @@
+# The page contains the user stores sorted by user. The Product Backlog page contains the prioritized user stories.
+
 ## As an Admin / Initial User
 * I want to be able to create an admin account so that I can manage other users.
 * I want to be able to create doctor accounts so they can use the application.
